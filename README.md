@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Use [SolidCraft](https://github.com/tangency-labs/solidcraft) instead: an open-source parametric CAD application that runs natively on Linux.
+
 <h1 align="center">Shapr3D for Linux</h1>
 
 <p align="center">
